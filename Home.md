@@ -1,0 +1,1 @@
+Welcome to the COMP3220-OpenDataAccessPortal Documentation Repository! In this Documentation Repository, you will find all of our documentation regarding the key aspects to our project. This includes the current phases and layout to our project development, as well as a better understanding of our overall project.
